@@ -1,0 +1,29 @@
+.book-container {
+    position: relative;
+}
+
+.read-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #c62828;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 6px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+#grt-counter {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background: #222;
+    color: white;
+    padding: 10px 14px;
+    font-size: 14px;
+    border-radius: 8px;
+    z-index: 9999;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}

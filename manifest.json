@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Graded Readers Tracker",
+    "version": "1.0.0",
+    "description": "Mark graded readers as read and track your progress.",
+    "content_scripts": [
+        {
+            "matches": ["https://english-e-reader.net/*"],
+            "js": ["content.js"],
+            "css": ["styles.css"]
+        }
+    ]
+}
