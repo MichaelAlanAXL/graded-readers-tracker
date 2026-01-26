@@ -5,9 +5,10 @@
     "description": "Mark graded readers as read and track your progress.",
     "content_scripts": [
         {
-            "matches": ["https://english-e-reader.net/*"],
-            "js": ["content.js"],
-            "css": ["styles.css"]
+            "matches": ["*://english-e-reader.net/*"],
+            "js": ["src/content.js"],
+            "css": ["assets/styles.css"],
+            "type": "module"
         }
     ]
 }
